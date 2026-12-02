@@ -24,6 +24,19 @@ The main objective was to understand transistor-level circuit design, transistor
 
 The first stage consists of an NMOS differential amplifier with a PMOS current mirror load. The second stage uses a common-source amplifier with frequency compensation. The output stage improves the current-driving capability of the circuit.
 
+## My Contribution
+
+This was a team project based on a research paper on a two-stage CMOS operational amplifier with Class A and B output stages.
+
+My primary contribution was implementing the circuit in Cadence Virtuoso using 180 nm CMOS technology. I worked on the major stages of implementation, from circuit design to verification.
+
+- Understanding the circuit architecture presented in the research paper.
+- MOSFET parameter extraction and transistor sizing.
+- Transistor-level schematic design in Cadence Virtuoso.
+- DC, AC and transient simulations.
+- Physical layout design and post-layout analysis.
+- Verification of circuit functionality and comparison of simulation results.
+
 ## Learning Outcomes
 
 Through this project, I gained practical experience in analog IC design, MOSFET characterization, physical layout and post-layout performance analysis.
